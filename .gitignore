@@ -1,0 +1,23 @@
+# API 키 등 비밀 정보 (절대 올리지 않음)
+.env
+.env.*
+
+# DB 백업 파일 (수정 전 복사본)
+hanbit_erp_backup.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# 조회·반영 로그 (STEP 1~3에서 생김)
+logs/
+*.log
+
+# 파이썬 임시 파일
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 개인 편집기 설정
+.vscode/
+.claude/settings.local.json
